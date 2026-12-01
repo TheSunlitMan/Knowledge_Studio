@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Анимации · Linear Algebra Studio</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top">
+  <a class="brand" href="../index.html">Knowledge Studio</a>
+  <nav aria-label="Разделы модуля"><a href="index.html#theory">Теория</a><a href="tasks.html">Задачи</a><a href="animations.html" aria-current="page">Анимации</a></nav>
+</header>
+<main id="main">
+<section class="task-intro"><p class="kicker">Линейная алгебра / Визуализация</p><h1>Анимации</h1><p>Восемь коротких сцен Manim. Под каждым роликом есть описание и ссылка на соответствующую главу.</p></section>
+<div class="animation-grid">
+<article class="task-sheet" id="inverse">
+<h2>Обратный элемент</h2>
+<video controls preload="none" aria-label="Поиск обратного к 2 по модулю 5" src="videos/ModularInverse.webm"></video>
+<p>Перебираем множители, пока произведение не даст остаток 1. Для 2 по модулю 5 подходит 3.</p><a href="index.html#fields">Поля и скаляры →</a>
+</article>
+<article class="task-sheet" id="dimension">
+<h2>Размерность над ℝ и ℂ</h2>
+<video controls preload="none" aria-label="Координаты комплексного числа над вещественным и комплексным полем" src="videos/FieldDimension.webm"></video>
+<p>Число 3+2i имеет координаты (3,2) над ℝ и одну координату 3+2i над ℂ.</p><a href="index.html#dimension-lab">Dimension Explorer →</a>
+</article>
+<article class="task-sheet" id="polynomials">
+<h2>Многочлен как вектор</h2>
+<video controls preload="none" aria-label="Сложение двух многочленов по коэффициентам" src="videos/PolynomialVectors.webm"></video>
+<p>Складываем 1+4t и 2−t через сумму пар коэффициентов и получаем 3+3t.</p><a href="index.html#spaces">Векторные пространства →</a>
+</article>
+<article class="task-sheet" id="affine">
+<h2>Прямая и ноль</h2>
+<video controls preload="none" aria-label="Параллельный сдвиг прямой относительно начала координат" src="videos/AffineLine.webm"></video>
+<p>После параллельного сдвига прямая больше не проходит через нулевой вектор.</p><a href="index.html#subspaces">Подпространства →</a>
+</article>
+<article class="task-sheet" id="sum">
+<h2>Два слагаемых</h2>
+<video controls preload="none" aria-label="Перенос второго вектора и результирующая стрелка" src="videos/VectorSum.webm"></video>
+<p>Начинаем второй вектор в конце первого. Результат ведёт из начала координат в конечную точку.</p><a href="index.html#span">Линейные комбинации →</a>
+</article>
+<article class="task-sheet" id="span-change">
+<h2>От прямой к плоскости</h2>
+<video controls preload="none" aria-label="Изменение направления второго вектора и сетка комбинаций" src="videos/SpanDimension.webm"></video>
+<p>Два коллинеарных вектора дают прямую. После поворота одного из векторов оболочка становится всей плоскостью, а точки показывают выборку комбинаций.</p><a href="index.html#span">Линейная оболочка →</a>
+</article>
+<article class="task-sheet" id="coordinates">
+<h2>Замена базиса</h2>
+<video controls preload="none" aria-label="Координаты одного вектора при смене первого вектора базиса" src="videos/BasisCoordinates.webm"></video>
+<p>Вектор (3,2) остаётся на месте. В базисе ((1,1),(0,1)) его координаты (3,−1).</p><a href="index.html#basis">Базис и размерность →</a>
+</article>
+<article class="task-sheet" id="projection">
+<h2>Ядро и образ проекции</h2>
+<video controls preload="none" aria-label="Точки плоскости проектируются на горизонтальную ось" src="videos/Projection.webm"></video>
+<p>Проекция T(x,y)=(x,0) отправляет каждый вектор вертикальной оси в ноль. Горизонтальная ось образует im T.</p><a href="index.html#maps">Линейные отображения →</a>
+</article>
+</div>
+</main>
+</body>
+</html>

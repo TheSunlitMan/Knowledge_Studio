@@ -72,3 +72,29 @@ Early Development — v0.1.0
 ---
 
 **Knowledge Studio — Do not just read knowledge. Explore it.**
+
+## Available Learning Modules
+
+### ML System Design
+
+Интерактивный справочник по проектированию ML-систем.
+
+Содержание:
+
+1. Introduction to ML System Design
+2. Problem Definition
+3. Preliminary Research
+4. Design Document
+5. Loss Functions and Metrics
+
+Особенности:
+
+- 5 учебных глав.
+- 10 интерактивных лабораторий.
+- Математические формулы и визуальные схемы.
+- Полнотекстовый поиск.
+- Тёмная и светлая темы.
+- Самопроверка и отслеживание прогресса.
+- Полностью автономный HTML.
+
+[Open ML System Design](docs/ml-system-design/index.html)

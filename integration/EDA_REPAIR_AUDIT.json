@@ -1,0 +1,28 @@
+{
+  "chapters": 5,
+  "cells": 320,
+  "laboratories": 9,
+  "embedded_original_figures_remaining": 14,
+  "synthetic_illustration": {
+    "cell": "eda_i-d4e4658f",
+    "sha256": "9f0b3f7541f950ec206d4bfbbe458cb8bf08cc7904f2ebe71bf52f4dca435c87",
+    "replaces": "https://ds100.org/course-notes/build/left_skew-46bd0950d9f95b5051e7e559d51047c3.png"
+  },
+  "unresolved": [
+    {
+      "chapter": "eda_ii",
+      "cell": 28,
+      "url": "https://ds100.org/course-notes/_public/cali_map-b10b60fca3ce12dcad16021ee65844e0.png"
+    },
+    {
+      "chapter": "eda_ii",
+      "cell": 70,
+      "url": "https://ds100.org/course-notes/_public/grouping_value_count-5287643ded0237112d8fc2de9fb79129.png"
+    },
+    {
+      "chapter": "eda_ii",
+      "cell": 72,
+      "url": "https://ds100.org/course-notes/_public/grouping_mean_enroll-87c7ad48ee6de0c02501c95ef16beeb6.png"
+    }
+  ]
+}
